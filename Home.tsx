@@ -9,7 +9,7 @@ type OutletContext = {
   setSearchQuery: (q: string) => void;
 };
 
-const INITIAL_PINS: Pin[] = [
+export const INITIAL_PINS: Pin[] = [
   { id: '1',  title: 'Fracasso, Queda, Insucesso, Inteligente',                     description: 'Fracasso, Queda, Insucesso, Inteligente',                                   imageUrl: '/img/msg-01.png', width: 400, height: 500, tags: ['tag1', 'tag2'] },
   { id: '2',  title: 'Autoperdão, Amadurecimento, Reflexões, Atitude, Desculpar, Próximo', description: 'Autoperdão, Amadurecimento, Reflexões, Atitude, Desculpar, Próximo', imageUrl: '/img/msg-02.png', width: 400, height: 550, tags: ['tag2', 'tag3'] },
   { id: '3',  title: 'Perdão, Higiene',                                             description: 'Perdão, Higiene',                                                       imageUrl: '/img/msg-03.png', width: 400, height: 700, tags: ['tag1', 'tag3'] },
