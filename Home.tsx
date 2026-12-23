@@ -106,6 +106,7 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-white">
       <main className="pt-24 pb-12">
+        
         {filteredPins.length > 0 ? (
           <MasonryLayout pins={filteredPins} onPinClick={setSelectedPin} />
         ) : (

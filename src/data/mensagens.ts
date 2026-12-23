@@ -57,7 +57,31 @@ export const MENSAGENS: Record<string, Mensagem> = {
     autor: 'Emmanuel',
     medium: 'Francisco Cândido Xavier',
   },
+  
+  '7': {
+    texto: ['Estás no mundo para tornar-te melhor e fazeres que o mundo seja menos triste e mais rico de esperança. Por menor que seja, faze da tua contribuição um hino de alegria e de respeito pela vida. Jamais desprezes os acontecimentos que te convidam à mudança de comportamento para melhor.'],
+    autor: 'Joanna de Ângelis',
+    medium: 'Divaldo Pereira Franco',
+  },
 
+
+  '8': {
+    texto: ['Enquanto alimentarmos o mal em nossos pensamentos, palavras e ações, estaremos sob os choques de retorno das nossas próprias criações dentro da vida.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+  '9': {
+    texto: ['A Justiça edifica a penitenciária. O amor levanta a escola. A Justiça tece o grilhão. O amor traz a bênção. Quem fere a outrem encarcera-se nas consequências da própria atitude. Quem auxilia adquire o tesouro da simpatia. Quem perdoa eleva-se. Quem se vinga desce aos despenhadeiros da sombra.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+  '10': {
+    texto: ['Quem será mais rico de verdadeira felicidade: o homem que agoniza sobre um monte de ouro ou aquele que pode respirar os perfumes do vale, entre a paz do trabalho e a misericórdia da luz?'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
 
 };
 
