@@ -85,7 +85,9 @@ const INITIAL_PINS: Pin[] = [
   { id: '73', title: 'Rogativa',  description: 'Rogativa',  imageUrl: '/img/msg-73.png', width: 400, height: 480, tags: ['tag2'] },
   { id: '74', title: 'Palavra',  description: 'Palavra',  imageUrl: '/img/msg-74.png', width: 400, height: 480, tags: ['tag2'] },
   { id: '75', title: 'Piedade',  description: 'Piedade',  imageUrl: '/img/msg-75.png', width: 400, height: 480, tags: ['tag2'] },
-
+  { id: '76', title: 'Silêncio',  description: 'Silêncio',  imageUrl: '/img/msg-76.png', width: 400, height: 480, tags: ['tag2'] },
+  { id: '77', title: 'Proteção',  description: 'Proteção',  imageUrl: '/img/msg-77.png', width: 400, height: 480, tags: ['tag2'] },
+  { id: '78', title: 'Bem-Aventurado',  description: 'Bem-Aventurado',  imageUrl: '/img/msg-78.png', width: 400, height: 480, tags: ['tag2'] },
 
 ];
 
