@@ -8,11 +8,57 @@ export interface Mensagem {
 
 // A chave é o id do pin em Home.tsx. Acrescente as demais mensagens aqui.
 export const MENSAGENS: Record<string, Mensagem> = {
+  
+  '1': {
+    texto: [
+      'Não se sente caído',
+      'Tudo que Jesus falou no Sermão da Montanha foi ao coração, ao sentimento.',
+      'Não disse nada ao raciocínio, porque é pela inteligência que caímos. Ele não disse: Bem-aventurados os inteligentes. Chegou mesmo, certa vez, a dar graças ao Pai por ter ocultado os segredos do Céu aos sábios e inteligentes.',
+      'Quem cai pelo amor, o próprio motivo da queda faz com que se reerga, mas quem cai pela inteligência não se sente caído'
+    ],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+    livro: '',
+  },
+
+
+  '2': {
+    texto: ['O autoperdão ajuda o amadurecimento moral, porque propicia clara visão da responsabilidade, levando o indivíduo a cuidadosas reflexões antes de tomar atitudes agressivas ou negligentes, precipitadas ou contraditórias no futuro.', 'Quando alguém se perdoa, aprende também a desculpar, oferecendo a mesma oportunidade ao seu próximo.'],
+    autor: 'Joanna de Ângelis',
+    medium: 'Divaldo P. Franco',
+  },
+
+  '3': {
+    texto: ['O perdão é a higiene da alma. Sem ele, o Espírito intoxica-se nas emanações do ódio, comprometendo a própria evolução.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '4': {
+    texto: [
+      'Seja qual for a dificuldade em que te encontres, não desanimes. A esperança é a luz da vida. Confiemos em Deus.',
+      
+    ],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+    
+  },
+
+
   '5': {
     texto: ['A batalha mais difícil de ser travada ocorre no teu mundo íntimo. Ninguém a vê, a aplaude ou a censura. É tua. Vitória, ou derrota, pertencerá a ti em silêncio. Nenhuma ajuda exterior poderá contribuir para o teu sucesso, ou conjuntura alguma te levará ao fracasso.'],
     autor: 'Joanna de Ângelis',
     medium: 'Divaldo P. Franco',
   },
+
+  '6': {
+    texto: ['Observa.', 'Nunca sabemos se a nossa humildade vive emoldurada no orgulho e nunca podemos precisar até que ponto caminha a nossa caridade sem o travão do egoísmo.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
 };
 
 export const slug = (pin: { id: string; title: string }) =>
