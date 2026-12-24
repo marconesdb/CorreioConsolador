@@ -106,13 +106,43 @@ export const MENSAGENS: Record<string, Mensagem> = {
 
 
    '14': {
-    texto: ['O mundo é um palco imensode provas e tribulações, funcionando à maneira de escola em que se nos apresentam vários tipos de educação e aprimoramento, mas nessa área imensa de lutas, podes perfeitamente criar, nos recessos da alma, a fé e a serenidade, a coragem e a fortaleza que podem garantir a paz e a segurança dentro de ti.'],
+    texto: ['O mundo é um palco imenso de provas e tribulações, funcionando à maneira de escola em que se nos apresentam vários tipos de educação e aprimoramento, mas nessa área imensa de lutas, podes perfeitamente criar, nos recessos da alma, a fé e a serenidade, a coragem e a fortaleza que podem garantir a paz e a segurança dentro de ti.'],
     autor: 'Emmanuel',
     medium: 'Francisco Cândido Xavier',
   },
 
    '15': {
     texto: ['Não permita que o egoísmo e a vaidade, o orgulho e a discórdia se enraízem no seu coração, lembrando que toda ideia de superestimação dos próprios valores é adubo nos espinheiros da irritação e do ódio.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+   '16': {
+    texto: ['Paz é o que precisam aqueles que perturbam o mundo. Ajude-os, pois para eles é difícil achar o caminho.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+   '17': {
+    texto: ['Disseram... que não vencerás em teus empreendimentos; que o teu doente querido está no clima da morte; que atravessarás longa noite de provações; que não mais encontrarás o trabalho que mais desejas; que não te recuperarás de certas perdas sofridas; que não realizarás os sonhos que acalentas; que os entes amados distantes de ti nunca mais te voltarão ao convívio; que o desgaste do corpo físico não mais te permitirá as realizações que tanto almejas; que, por essa ou aquela falta, andarás sobre a Terra constantemente sobre pedras e espinhos. Tudo isso disseram...Entretanto, continua agindo e servindo, orando e esperando, porque as opiniões de Deus são diferentes.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+  '18': {
+    texto: ['Das riquezas que a Divina Providência lhe empresta, uma existe que o homem não consegue armazenar: é o tesouro dos dias. Toda criatura é obrigada a gastar as próprias horas, trocando-as por algo. Há quem as troque por trabalho e cultura, serviço ao próximo e dever cumprido ou ociosidade e queixume, irritação e rebeldia.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+  '19': {
+    texto: ['Habitue-se a respeitar as criaturas que adotem pontos de vista diferentes dos seus e que elegeram um gênero de felicidade diversa da sua, para viverem na Terra com o necessário equilíbrio.'],
+    autor: 'André Luiz',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+  '20': {
+    texto: ['Resguarde-se dos tentáculos do desânimo, com a prece sincera; das arremetidas da sombra, com a vigilância efetiva; dos ataques do medo, com a luz da meditação; dos miasmas do tédio, com o serviço incessante; das nuvens da ignorância, com a bênção do estudo; das labaredas da revolta, com a fonte da confiança; das armadilhas do fanatismo, com a fé raciocinada; das águas mortas do estacionamento, com o trabalho constante e desinteressado no bem.'],
     autor: 'Emmanuel',
     medium: 'Francisco Cândido Xavier',
   },
