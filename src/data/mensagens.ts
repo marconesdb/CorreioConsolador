@@ -82,7 +82,40 @@ export const MENSAGENS: Record<string, Mensagem> = {
     autor: 'Emmanuel',
     medium: 'Francisco Cândido Xavier',
   },
+  
 
+  '11': {
+    texto: ['Ninguém se elevará para Deus, humilhando ou perturbando, no campo infeliz da discórdia e da crueldade, ainda mesmo que o nome do Senhor lhes marque a visitação e lhes cintile na boca.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '12': {
+    texto: ['Auxiliar aos outros é recomendação do Céu e, em razão disso, auxiliemos sempre, seja amparando a um companheiro infeliz, protegendo uma fonte ameaçada pela secura ou plantando uma árvore benfeitora que amanhã falará por nós à margem do caminho.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '13': {
+    texto: ['Compreendam que não estão sozinhos. Há muitos colaboradores do Mundo Espiritual Superior ao seu lado, que leem os pensamentos, que veem as necessidades, sentem as urgências de cada criatura. Para isso procurem sempre revigorar a ligação íntima de seus espíritos com esses Divinos Professores.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+   '14': {
+    texto: ['O mundo é um palco imensode provas e tribulações, funcionando à maneira de escola em que se nos apresentam vários tipos de educação e aprimoramento, mas nessa área imensa de lutas, podes perfeitamente criar, nos recessos da alma, a fé e a serenidade, a coragem e a fortaleza que podem garantir a paz e a segurança dentro de ti.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+   '15': {
+    texto: ['Não permita que o egoísmo e a vaidade, o orgulho e a discórdia se enraízem no seu coração, lembrando que toda ideia de superestimação dos próprios valores é adubo nos espinheiros da irritação e do ódio.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
 };
 
 export const slug = (pin: { id: string; title: string }) =>
