@@ -146,6 +146,111 @@ export const MENSAGENS: Record<string, Mensagem> = {
     autor: 'Emmanuel',
     medium: 'Francisco Cândido Xavier',
   },
+
+
+   '21': {
+    texto: ['Diante do mal quantas vezes... Censuramos o próximo. Desertamos do testemunho da paciência. Criticamos sem pensar. Abandonamos companheiros infelizes à própria sorte. Esquecemos a solidariedade. Fugimos ao dever de servir. Abraçamos o azedume. Queixamo-nos uns dos outros. Perdemos tempo em lamentações. Deixamos o campo das próprias obrigações. Avinagramos o coração. Desmandamo-nos na conduta. Agravamos problemas. Aumentamos os próprios débitos. Complicamos situações. Esquecemos a prece. Desacreditamos a fraternidade. E, às vezes, olvidamos até mesmo a fé viva em Deus... Entretanto a fórmula da vitória sobre o mal ainda e sempre é aquela senha de Jesus! Amais-vos uns aos outros como eu vos amei!'],
+    autor: 'Bezerra de Menezes',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '22': {
+    texto: ['Senhor, Sabemos o que nos dizes, Ensina-nos a escutar-te. Conhecemos o caminho, Ensina-nos a percorrê-lo. Procuramos a paz, Ensina-nos a descobri-la. Possuímos o amor, Ensina-nos a sublimá-lo. Temos o trabalho, Ensina-nos a servir. Concedeste-nos a fé, Ensina-nos a mantê-la. Assimilamos a cultura, Ensina-nos a iluminá-la. Colhemos o benefício, Ensina-nos a plantá-lo. Admiramos a humildade, Ensina-nos a adquiri-la. Medimos o tempo, Ensina-nos a aproveitá-lo. Retemos os recursos, Ensina-nos a distribuí-los. Necessitamos da ordem, Ensina-nos a guardá-la. Ansiamos por mais luz, Ensina-nos a estendê-la.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '23': {
+    texto: ['O homem recebe, igualmente, o Sol da Providência e a chuva de dádivas, as facilidades da cooperação e o campo da oportunidade, a defesa do amor e o adubo do sofrimento, o carinho dos mensageiros de Jesus e a bênção das experiências diversas; todavia, somos constrangidos a romper por nós mesmos os envoltórios inferiores, elevando-nos para a Luz Divina.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '24': {
+    texto: ['Abençoemos aqueles que se preocupam conosco, que nos amam, que nos atendem as necessidades. Valorizemos o amigo que nos socorre, que se interessa por nós, que nos escreve, que nos telefona para saber como estamos indo. A amizade é uma dádiva de Deus. Mais tarde, haveremos de sentir falta daqueles que não nos deixam experimentar solidão.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '25': {
+    texto: ['O amor é ciência de sublimação para Deus e a felicidade para crescer deve dividir-se. Não há rupturas de laços entre os que se amam no infinito do espaço e na eternidade do tempo.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '26': {
+    texto: ['Se sabes, atende ao que ignora, sem ofuscá-lo com a tua luz. Se tens, ajuda ao necessitado, sem molestá-lo com tua posse. Se amas, não firas o objeto amado com exigências. Se pretendes curar, não humilhes o doente. Se queres melhorar os outros, não maldigas ninguém. Se ensinas a caridade, não te trajes de espinhos, para que teu contato não dilacere os que sofrem. Tem cuidado na tarefa que o Senhor te confiou. É muito fácil servir à vista. Todos querem fazê-lo, procurando o apreço dos homens. Difícil, porém, é servir às ocultas, sem o ilusório manto da vaidade.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '27': {
+    texto: ['Não te demores no prazer que hoje te suscita apenas gargalhadas para cerrar-se amanhã em amargosa penitência. Procuremos a felicidade com Jesus que ainda não está completamente neste mundo, para que este mundo se levante para a felicidade perfeita.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '28': {
+    texto: ['Ser grande à frente dos homens é sempre fácil. A astúcia consegue semelhante fantasia sem qualquer obstáculo. Mas ser pequenino, diante das criaturas para servirmos realmente aos interesses do Senhor, junto da Humanidade, é trabalho de raros.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '29': {
+    texto: ['A caridade legítima jamais aparece concorrendo aos títulos da gratidão, nunca reclama, não se ensoberbece, não persegue, não se lastima, não odeia e nunca desencoraja a ninguém.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '30': {
+    texto: ['Muitos se elevam à grande altura nos domínios da posse efêmera, abusando da terra e do metal que a vida lhes oferece, por algum tempo, e acabam caídos, gritando por socorro, nos escombros das próprias ilusões.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+  '31': {
+    texto: ['Não desconhecemos que na base do dinheiro é que se fazem os aviões e os arranha-céus, entretanto, é igualmente com ele que se consegue o lençol para o doente desamparado ou a xícara de leite para a criança desvalida.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '32': {
+    texto: ['Deixa que a bondade e a compreensão, a fé e a harmonia se expressem por teu pensamento, a fim e que o Sol do Amor resplenda em teu roteiro.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '33': {
+    texto: ['As leis de Deus encontram-se registradas na consciência humana, para que saibamos como agir, para que agir e por que agir sempre da maneira melhor para todos. Assim, não te comprometas com o mal, o crime, o vício, liberando-te da culpa por antecipação. Tal atitude será, na tua felicidade, uma questão de consciência.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '34': {
+    texto: ['Devemos revestir-nos de paciência, amor, compreensão, devotamento, bom ânimo e humildade, a fim de aprender e vencer, na luta doméstica. No mundo, o lar é a primeira escola da reabilitação e do reajuste.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '35': {
+    texto: ['Deus não nos envia problemas de que não estejamos necessitados. Aceitação e paciência, sem fuga ao trabalho, são quase sempre a metade do êxito em qualquer teste a que estejamos submetidos, em nosso proveito próprio.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
 };
 
 export const slug = (pin: { id: string; title: string }) =>
