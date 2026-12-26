@@ -63,7 +63,7 @@ const Cartaz: React.FC<Props> = ({ titulo, msg, arquivo }) => {
       <p className="text-center my-6">
         <button onClick={baixar} disabled={gerando}
           className="bg-red-600 text-white px-6 py-3 rounded-full font-bold disabled:opacity-60">
-          {gerando ? 'Gerando imagem…' : 'Baixar em PNG'}
+          {gerando ? 'Gerando imagem…' : 'Baixar Imagem'}
         </button>
       </p>
     </>

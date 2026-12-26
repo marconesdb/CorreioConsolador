@@ -251,6 +251,82 @@ export const MENSAGENS: Record<string, Mensagem> = {
     autor: 'Emmanuel',
     medium: 'Francisco Cândido Xavier',
   },
+
+
+  
+  '36': {
+    texto: ['Por mais sofras jamais desanimes. O problema aparece carregando a lição. Surge a crise revelando a verdade. Provações no caminho somam experiência. Deus sabe o que precisas para seres feliz. Segue à frente e não temas escorando-te em Deus.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+   '37': {
+    texto: ['Não sonegues aos outros a bênção da alegria. Sobram dores na Terra. Sê a luz do otimismo. A Natureza inteira é júbilo em serviço. A flor perfuma os céus, Aves cantam nos ninhos. Irradia a esperança, fala em bondade e paz. Deus fez da própria noite Berço do amanhecer.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+    '38': {
+    texto: ['Mesmo que não entendas, de pronto, os desígnios da Providência Divina, recebe a provação como sendo o melhor que merecemos hoje, em favor do amanhã, e, ainda que lágrimas dolorosas te lavem a alma toda, rende graças a Deus.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+   '39': {
+    texto: ['Se sabes, atende ao que ignora, sem ofuscá-lo com a tua luz. Se tens, ajuda ao necessitado, sem molestá-lo com tua posse. Se amas, não firas o objeto amado com exigências. Se pretendes curar, não humilhes o doente. Se queres melhorar os outros, não maldigas ninguém. Se ensinas a caridade, não te trajes de espinhos, para que teu contato não dilacere os que sofrem. Tem cuidado na tarefa que o Senhor te confiou. É muito fácil servir à vista. Todos querem fazê-lo, procurando o apreço dos homens. Difícil, porém, é servir às ocultas, sem o ilusório manto da vaidade.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+    '40': {
+    texto: ['Deixa que a bondade e a compreensão, a fé e a harmonia se expressem por teu pensamento, a fim de que o Sol do Amor resplenda em teu roteiro.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+    '41': {
+    texto: ['Orai, trabalhai e esperai. Palmilhai todos os caminhos da prova com destemor e serenidade. Amai muito, embora com amargos sacrifícios, porque o amor é a única moeda que assegura a paz e a felicidade no Universo.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+    '42': {
+    texto: ['Na hora da irritação que te ocorra: não grites; não escrevas; não prometas; não te ausentes; não compres; não vendas; não te agites; não opines; não gracejes; não reclames. Recolhe-te ao silêncio por alguns minutos e entrega-te à oração, rogando o auxílio da Providência Divina. Sentirás, então, que a crise haverá deixado e retornarás à normalidade própria da vida, para reger com segurança as próprias decisões.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+    '43': {
+    texto: ['Eis que Deus te abençoa, a cada instante, no ar que respiras, no pão que te nutre, no remédio que refaz, na palavra que anima, no socorro que alivia, na oração que consola.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+    '44': {
+    texto: ['Trabalhemos na grande colmeia da evolução, sem outra preocupação que não seja a de bem servir Àquele que, das Alturas, sabe de todas as nossas lutas e lágrimas. Confiemos n’Ele. Do seu coração augusto e misericordioso parte a fonte da luz e da vida, da harmonia e da paz para todos os corações. Que Ele vos abençoe.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+    '45': {
+    texto: ['Quando estiveres em dúvida, resolve pela atitude menos prejudicial ao próximo e a ti próprio. Evita arriscar-te e arruinar outras pessoas. Age com serenidade, certo de que o teu gesto repercutirá nas demais pessoas, de acordo com a emoção e o conteúdo de que se revista.'],
+    autor: 'Joanna de Ângelis',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+   '46': {
+    texto: [''],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
 };
 
 export const slug = (pin: { id: string; title: string }) =>
