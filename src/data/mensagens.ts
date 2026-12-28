@@ -323,6 +323,124 @@ export const MENSAGENS: Record<string, Mensagem> = {
   },
 
    '46': {
+    texto: ['Todos temos problemas a resolver, mas todos somos concitados pela sabedoria da vida a doar calma e cooperação, paz e felicidade aos outros, para que os outros nos ajudem na solução de nossos próprios enigmas.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+   '47': {
+    texto: ['Senhor, que saibamos agradecer a tua proteção e a tua bondade nas horas de alegria e de triunfo; entretanto, que nos dias de aflição e de fracasso, possamos sentir conosco a luz de tua vigilância e de tua benção!'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+   '48': {
+    texto: ['Sê tu quem auxilie, quem encoraje a esperança, quem aclara o caminho e quem estende sobre a vida o manto da paz.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+   '49': {
+    texto: ['Creio que a importância do Evangelho de Jesus, em nossa evolução espiritual é semelhante à importância do sol na sustentação de nossa vida física.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+   '50': {
+    texto: ['A alma corajosa não é aquela que se dispõe a revidar o golpe recebido e sim aquela que sabe desculpar e esquecer.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+   '51': {
+    texto: ['Num só dia, é possível a prática de atos numerosos. Numa hora apenas tua mente pode criar múltiplos pensamentos. Não olvides que todos nós estamos plantando espiritualmente no tempo.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+   '52': {
+    texto: ['Deixa que a bondade e a compreensão, a fé e a harmonia se expressem por teu pensamento, a fim de que o Sol do Amor resplenda em teu roteiro.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+   '53': {
+    texto: ['Basta para nós saber que acima de todas as lutas e de todas as dores há de pairar para sempre o Sol Divino de Sua Providência e de Sua Misericórdia.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+   '54': {
+    texto: ['Nosso coração é, diariamente, lido pelos outros na palavra que emitimos, na frase que escrevemos, no compromisso que assumimos ou nos gestos que praticamos.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+
+   '55': {
+    texto: ['Frequentemente, anseias por segurança e tranquilidade, no entanto, é forçoso não esquecer que paz e estabilidade estão em ti e se irradiam de ti.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+   '56': {
+    texto: ['Acende a luz do sorriso na própria face e deixa que a bondade e a compreensão te orientem os modos e as palavras. Trata os outros como desejas que os outros te tratem. Em seguida, observa os resultados.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+   '57': {
+    texto: ['Confia em Deus. Sofre com paciência: faze o que puderes pela conservação da paz; evita os assuntos amargos; não penses mal de ninguém; esquece as nuvens que passaram; desculpa aos que, porventura, te hajam ofendido; não percas a bênção do trabalho; serve sempre; cultiva a alegria de ser útil e triunfarás sempre, com a bênção de Deus, nas provas de cada dia.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+
+   '58': {
+    texto: ['É impossível auxiliar o mundo, quando ainda não conseguimos ser úteis nem mesmo a uma casa pequena.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+   '59': {
+    texto: ['Faze cada manhã uma lista dos bens que Deus já colocou à tua disposição e observarás que o mal é nuvem passageira no céu de tuas ideias e emoções; então te desvencilharás, rapidamente, de todos os laços que ainda te prendam, porventura, à sombra de ontem para encontrares hoje o melhor tempo de sentir o bem, conhecer o bem, crer no bem e praticar o bem, na romagem evolutiva em que todos nos achamos, buscando, passo a passo, a vida perfeita para a felicidade maior.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+   '60': {
+    texto: ['Ninguém é suficientemente: bom para julgar os maus; humilde para julgar os orgulhosos; caridoso para julgar os egoístas; sábio para julgar os ignorantes; sincero para julgar os falsos; justo para julgar os injustos; forte para julgar os fracos; grato para julgar os ingratos; puro para julgar os pecadores; fiel para julgar os que desertam dos deveres. Na verdade, ninguém é suficientemente perfeito para exigir dos outros o que ainda não realizou dentro de si. Recordemos Jesus, que, sendo suficientemente bom, justo sábio e perfeito, não nos julga e, sim, nos ama a todos nós, que ainda odiamos, perseguimos, invejamos.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+   '61': {
     texto: [''],
     autor: 'Emmanuel',
     medium: 'Francisco Cândido Xavier',
