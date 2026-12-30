@@ -441,6 +441,74 @@ export const MENSAGENS: Record<string, Mensagem> = {
 
 
    '61': {
+    texto: ['Aceita a própria vida, buscando melhorá-la. Abraça os que te cercam, doando-lhes auxílio. Nada exijas. Trabalha. Não condenes. Constrói. Se a provação chegou, acata-lhe os ensinos. Se fiel a ti mesmo, serve, segue e não temas. Se te aceitas como és, Deus te fará feliz.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '62': {
+    texto: ['Orai, trabalhai e esperai. Palmilhai todos os caminhos da prova com destemor e serenidade. Amai muito, embora com amargos sacrifícios, porque o amor é a única moeda que assegura a paz e a felicidade no Universo.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '63': {
+    texto: ['Irmão, tenha fé e perseverança, que Deus te auxiliará e protegerá. Sintonize as forças positivas através da oração e do trabalho no bem. Procure melhorar-se a cada dia e, então, encontrarás a paz e a harmonia necessária ao teu bem-estar moral. Com fé, paciência e coragem, encontrarás o caminho da luz e da serenidade.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '64': {
+    texto: ['Lançai para diante o olhar. Quanto mais vos elevardes pelo pensamento, acima da vida material, tanto menos vos magoarão as coisas da Terra.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '65': {
+    texto: ['A prece ilumina. O trabalho liberta. A prece guia. O trabalho defende. A prece reanima. O trabalho restaura.  A prece consola. O trabalho sustenta. A prece é silêncio que inspira. O trabalho é atividade que aperfeiçoa.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '66': {
+    texto: ['A cada momento somos testados em matéria de paciência, por todos os lados. Precisamos de fazer um acordo íntimo: criarmos dentro de nós um tribunal íntimo que nos abençoe, nos preserve da cólera, para que a violência diminua no mundo.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '67': {
+    texto: ['O que eu tenho não me pertence embora faça parte de mim. Tudo o que sou me foi um dia emprestado pelo Criador, para que eu possa dividir com aqueles que entram na minha vida.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '68': {
+    texto: ['Senhor Jesus, que a Tua luz afaste do meu caminho as trevas que se projetam de mim mesmo; que a tua inspiração me guie nas decisões que devo tomar para o dia de hoje; que eu não seja instrumento do mal para ninguém; que a Tua bondade me ensine a ser melhor e que o Teu perdão me incline à misericórdia para com os meus semelhantes.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '69': {
+    texto: ['Não ignorar as crises do mundo; entretanto, reconhecer que, se reequilibrarmos o nosso próprio mundo por dentro - esculpindo-lhe a tranquilidade e a segurança em alicerces de compreensão e atividade, discernimento e serviço, perceberemos, de pronto, que as crises externas são fenômenos necessários ao burilamento da vida, para que a vida não se tresmalhe da rota que as Leis do Universo lhe assinalam no rumo da perfeição.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '70': {
     texto: [''],
     autor: 'Emmanuel',
     medium: 'Francisco Cândido Xavier',
