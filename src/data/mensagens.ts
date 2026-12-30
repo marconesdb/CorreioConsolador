@@ -509,7 +509,70 @@ export const MENSAGENS: Record<string, Mensagem> = {
 
 
   '70': {
-    texto: [''],
+    texto: ['Não conserves lembranças amargas. Viste o sonho desfeito. Escutaste a resposta de fel. Colheste abandono. Padeceste desilusão. Entretanto, recomeçar é bênção na Lei de Deus. A possibilidade da espiga ressurge na sementeira. A água, feita vapor, regressa da nuvem para a riqueza da fonte. Recomecemos, pois, qualquer esforço com firmeza, lembrando-nos, todavia, de que tudo volta, menos a oportunidade esquecida, que será sempre uma perda real.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+  '71': {
+    texto: ['O homem desesperado alcançou, um dia, a presença do Cristo e clamou: Senhor, que fazer para sair do labirinto da Terra? Tudo sombra... maldade e indiferença, angústia e aflição dominam as criaturas que, a meu ver, se debatem num mar de trevas...Senhor, onde o caminho que me assegure a libertação? Jesus afagou o infeliz e respondeu, generosamente: Filho, ninguém te impedede acender a própria luz.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '72': {
+    texto: ['Senhor, ampara-nos, a fim de que o nosso sentimento se harmonize com a tua vontade e que possamos, cada dia, ser instrumentos vivos e operosos da paz e do amor, do aperfeiçoamento e da alegria, de acordo com a tua Lei.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '73': {
+    texto: ['Fortaleça-nos, ó Senhor, já que somos ainda fracos na edificação do seu divino reino. Ilumina-nos a sua graça, já que ainda não nos foi possível expulsar todos os resquícios de sombras do passado, que nos povoam o coração.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '74': {
+    texto: ['Senhor! Deste-me a palavra por semente de luz. Auxilia-me a cultivá-la.Não me permitas envolve-la na sombra que projeto. Ajuda-me a lembrar o que deve ser dito e a lavar da memória tudo aquilo que a tua bondade espera se lance no esquecimento. Traze-me o coração ao raciocínio, sincero sem aspereza, brando sem preguiça, fraterno sem exigência, e deixa, Senhor, que a minha palavra te obedeça à vontade, hoje e sempre.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '75': {
+    texto: ['Não te pedimos a isenção das provas necessárias, mas apelamos para sua misericórdia, a fim de que as nossas forças consigam superá-las. Não te rogamos a supressão dos problemas que nos afligem a estrada; no entanto, esperamos o apoio do teu amor, para que lhes confiramos a devida solução com base em nosso próprio esforço.'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '76': {
+    texto: ['Quando ouvimos palavras infelizes. Quando alguém está irritado. Quando a maledicência nos procura. Quando a ofensa nos golpeia. Quando alguém se encoleriza. Quando a crítica nos fere. Quando escutamos a calúnia. Quando a ignorância nos acusa. Quando o orgulho nos humilha. Quando a vaidade nos provoca. O silêncio é a gentileza do perdão que se cala e espera o tempo.'],
+    autor: 'Meimei',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '77': {
+    texto: ['Senhor, que saibamos agradecer a tua proteção e a tua bondade nas horas de alegria e de triunfo; entretanto, que nos dias de aflição e de fracasso, possamos sentir conosco a luz de tua vigilância e de tua benção!'],
+    autor: 'Emmanuel',
+    medium: 'Francisco Cândido Xavier',
+  },
+
+
+
+  '78': {
+    texto: ['Mil vezes bem-aventurada seja cada hora de tua paciência diante daqueles que não te compreendam ou te esqueçam, te firam ou te achincalhem, porque a paciência, invariavelmente feita de bondade e silêncio, abnegação e esquecimento do mal, é donativo essencialmente da alma, bênção da fonte divina do amor.'],
     autor: 'Emmanuel',
     medium: 'Francisco Cândido Xavier',
   },
